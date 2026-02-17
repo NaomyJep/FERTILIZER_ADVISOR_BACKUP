@@ -1,0 +1,291 @@
+subcounty_id,subcounty_name,county
+293,Likuyani,30
+290,Sigor,47
+289,Pokot South,47
+288,Kapenguria,47
+287,Kacheliba,47
+286,Wajir West,47
+285,Wajir South,16
+284,Wajir North,16
+283,Wajir East,16
+282,Tarbaj,16
+281,Eldas,16
+280,Vihiga,46
+279,Sabatia,46
+278,Luanda,46
+277,Hamisi,46
+276,Emuhaya,46
+275,Turbo,33
+274,Soy,33
+273,Moiben,33
+272,Kesses,33
+271,Kapseret,33
+270,Ainabkoi,33
+269,Turkana West,29
+268,Turkana South,29
+267,Turkana North,29
+266,Turkana East,29
+265,Turkana Central,29
+264,Loima,29
+263,Saboti,32
+262,Kwanza,32
+261,Kiminini,32
+260,Endebess,32
+259,Cherangany,32
+258,Tharaka,21
+257,Maara,21
+256,Chuka/Igambang'Ombe,21
+255,Garsen,13
+254,Galole,13
+253,Bura,13
+252,Wundanyi,15
+251,Voi,15
+250,Taveta,15
+249,Mwatate,15
+248,Ugunja,15
+247,Ugenya,45
+246,Rarieda,45
+245,Gem,45
+244,Bondo,45
+243,Alego Usonga,45
+242,Samburu West,31
+241,Samburu North,31
+240,Samburu East,31
+239,Tetu,25
+238,Othaya,25
+237,Nyeri Town,25
+236,Mukurweini,25
+235,Mathira,25
+234,Kieni,25
+233,Ol Kalou,24
+232,Oljoroorok,24
+231,Ndaragwa,24
+230,Kipipiri,24
+229,Kinangop,24
+228,West Mugirango,44
+227,North Mugirango,44
+226,Kitutu Masaba,44
+225,Borabu,44
+224,Narok West,38
+223,Narok South,38
+222,Narok North,38
+221,Narok East,38
+220,Kilgoris,38
+219,Emurua Dikirr,38
+218,Tinderet,34
+217,Nandi Hills,34
+216,Mosop,34
+215,Emgwen,34
+214,Chesumei,34
+213,Aldai,34
+212,Subukia,37
+211,Rongai,37
+210,Njoro,37
+209,Nakuru Town West,37
+208,Nakuru Town East,37
+207,Naivasha,37
+206,Molo,37
+205,Kuresoi South,37
+204,Kuresoi North,37
+203,Gilgil,37
+202,Bahati,37
+201,Westlands,9
+200,Starehe,9
+199,Ruaraka,9
+198,Roysambu,9
+197,Mathare,9
+196,Makadara,9
+195,Langata,9
+194,Kibra,9
+193,Kasarani,9
+192,Kamukunji,9
+191,Embakasi West,9
+190,Embakasi South,9
+189,Embakasi North,9
+188,Embakasi East,9
+187,Embakasi Central,9
+186,Dagoretti South,9
+185,Dagoretti North,9
+184,Mathioya,27
+183,Maragwa,27
+182,Kiharu,27
+181,Kigumo,27
+180,Kangema,27
+179,Kandara,27
+178,Gatanga,27
+177,Nyali,10
+176,Mvita,10
+175,Likoni,10
+174,Kisauni,10
+173,Jomvu,10
+172,Changamwe,10
+171,Uriri,42
+170,Suna West,42
+169,Suna East,42
+168,Rongo,42
+167,Nyatike,42
+166,Kuria West,42
+165,Kuria East,42
+163,Tigania West,20
+162,Tigania East,20
+161,Imenti South,20
+160,North Imenti,20
+159,Igembe South,20
+158,Igembe North,20
+157,Igembe Central,20
+156,Imenti Central,20
+155,Buuri,20
+154,Saku,18
+153,North Horr,18
+152,Moyale,18
+151,Laisamis,18
+150,Mandera West,17
+149,Mandera South,17
+148,Mandera North,17
+147,Mandera East,17
+146,Lafey,17
+145,Banissa,17
+144,Mbooni,23
+143,Makueni,23
+142,Kilome,23
+141,Kibwezi West,23
+140,Kibwezi East,23
+139,Kaiti,23
+138,Yatta,1
+137,Mwala,1
+136,Mavoko,1
+135,Matungulu,1
+134,Masinga,1
+133,Machakos Town,1
+132,Kathiani,1
+131,Kangundo,1
+130,Lamu West,14
+129,Lamu East,14
+128,Laikipia West,36
+127,Laikipia North,36
+126,Laikipia East,36
+125,Msambweni,11
+124,Matuga,11
+123,Lunga Lunga,11
+122,Kinango,11
+121,Mwingi West,22
+120,Mwingi North,22
+119,Mwingi Central,22
+118,Kitui West,22
+117,Kitui South,22
+116,Kitui Rural,22
+115,Kitui East,22
+114,Kitui Central,22
+113,Seme,41
+112,Nyando,41
+111,Nyakach,41
+110,Muhoroni,41
+109,Kisumu West,41
+108,Kisumu East,41
+107,Kisumu Central,41
+106,South Mugirango,43
+105,Nyaribari Masaba,43
+104,Nyaribari Chache,43
+103,Kitutu Chache South,43
+102,Kitutu Chache North,43
+101,Bonchari,43
+100,Bomachoge Chache,43
+99,Bomachoge Borabu,43
+98,Bobasi,43
+97,Ndia,26
+96,Mwea,26
+95,Kirinyaga Central,26
+94,Gichugu,26
+93,Rabai,12
+92,Malindi,12
+91,Magarini,12
+90,Kilifi South,12
+89,Kilifi North,12
+88,Kaloleni,12
+87,Ganze,12
+86,Thika Town,28
+85,Ruiru,28
+84,Limuru,28
+83,Lari,28
+82,Kikuyu,28
+81,Kiambu,28
+80,Kiambaa,28
+79,Kabete,28
+78,Juja,28
+77,Githunguri,28
+76,Gatundu South,28
+75,Gatundu North,28
+74,Sigowet/Soin,40
+73,Kipkelion West,40
+72,Kipkelion East,40
+71,Bureti,40
+70,Belgut,40
+69,Ainamoi,40
+68,Shinyalu,30
+67,Navakholo,30
+66,Mumias West,30
+65,Mumias East,30
+64,Matungu,30
+63,Malava,30
+62,Lurambi,30
+61,Khwisero,30
+60,Ikolomani,30
+59,Butere,30
+58,Kajiado West,39
+57,Kajiado South,39
+56,Kajiado North,39
+55,Kajiado East,39
+54,Kajiado Central,39
+53,Isiolo South,19
+52,Isiolo North,19
+51,Suba,8
+50,Rangwe,8
+49,Ndhiwa,8
+48,Mbita,8
+47,Kasipul,8
+46,Karachuonyo,8
+45,Kabondo Kasipul,8
+44,Homa Bay Town,8
+43,Lagdera,7
+42,Ijara,7
+41,Garissa Township,7
+40,Fafi,7
+39,Dadaab,7
+38,Balambala,7
+37,Runyenjes,6
+36,Mbeere South,6
+35,Mbeere North,6
+34,Manyatta,6
+33,Marakwet West,5
+32,Marakwet East,5
+31,Keiyo South,5
+30,Keiyo North,5
+29,Teso South,4
+28,Teso North,4
+27,Nambale,4
+26,Matayos,4
+25,Funyula,4
+24,Butula,4
+23,Budalangi,4
+22,Webuye East,3
+21,Webute West,3
+20,Tongaren,3
+19,Sirisia,3
+18,Mt. Elgon,3
+17,Lugari,30
+16,Likuyani,3
+15,Kimilili,3
+14,Kanduyi,3
+13,Kabuchai,3
+12,Bumula,3
+11,Sotik,2
+10,Konoin,2
+9,Chepalungu,2
+8,Bomet East,2
+7,Bomet Central,2
+6,Tiaty,35
+5,Mogotio,35
+4,Eldama Ravine,35
+3,Baringo South,35
+2,Baringo North,35
+1,Baringo Central,35

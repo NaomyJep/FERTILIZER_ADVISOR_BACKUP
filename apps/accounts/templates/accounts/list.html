@@ -1,0 +1,134 @@
+{% extends 'base.html' %}
+<!-- load neccessities -->
+{% load i18n crispy_forms_tags widget_tweaks static %}
+
+<!-- title -->
+{% block title %} {% trans "Laboratory List | " %} {% endblock %}
+
+<!--extra css -->
+{% block extra_css %}
+<!-- Custom styles for this page -->
+<link
+  href="{% static 'vendor/datatables/dataTables.bootstrap4.min.css' %}"
+  rel="stylesheet"
+/>
+{% endblock %}
+
+<!--content-->
+{% block content %}
+
+      <div id="wrapper">
+        {% include "includes/sidebar/_sidebar_admin.html" %}
+
+        <div id="page-wrapper" class="gray-bg" style="min-height: 333px;">
+            <div class="row border-bottom">
+                {% include "includes/_topbar.html" %}
+            </div>
+			
+      <div class="row wrapper border-bottom white-bg page-heading">
+        <div class="col-lg-10">
+          <h2>User</h2>
+          <ol class="breadcrumb">
+            <li>
+              <a href="{% url 'core:home' %}">Home</a>
+            </li>
+            <!--
+            <li>
+              <a>Forms</a>
+            </li>
+            <li class="active">
+              <strong>Basic Form</strong>
+            </li>
+            -->
+          </ol>
+        </div>
+        <div class="col-lg-2">
+        </div>
+      </div>	
+	
+      <div class="wrapper wrapper-content animated fadeInRight ecommerce">
+    
+              <div class="row">
+                  <div class="col-lg-12">
+                      <div id="nestable-menu">		
+      
+            </div>
+          </div>
+        </div>
+      
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="ibox">
+              <div class="ibox-title">
+                <h5>User List <!--<small>All fields are required.</small>--></h5>
+              </div>
+              <div class="ibox-content">
+      
+        <table class="footable table table-stripped toggle-arrow-tiny" data-page-size="15">
+          <thead>
+          <tr>
+            <th data-toggle="true">Full Name</th>
+            <th data-hide="all">Role</th>	
+            <th data-hide="all">Laboratory</th>						
+            <th data-hide="phone">Email</th>								
+            <th data-hide="phone">Last Login</th>
+            <th data-hide="phone">Status</th>
+            <th class="text-right" data-sort-ignore="true">Action</th>
+          </tr>
+          </thead>
+          <tbody>
+      
+          {% for object in object_list %}
+          <tr>
+            <td>{{ object.first_name }} {{ object.surname }}</td>
+            <td>{{ object.role }}</td>		
+            <td>{{ object.email }}</td>													
+            <td><span class="label label-primary">{{ object.is_active }}</span></td>											
+            <td class="text-right">
+              <div class="btn-group">
+                <a href="#" class="btn-white btn btn-xs" role="button">View</a>	
+                <a href="/sys_users_cp.php?do=usr_com_edt&amp;id=7" class="btn-white btn btn-xs" role="button">Edit</a>	
+              </div>
+            </td>
+          </tr>		
+          {% endfor %}											
+        
+        
+          </tbody>
+          <tfoot>
+          <tr>
+            <td colspan="7">
+              <ul class="pagination pull-right"></ul>
+            </td>
+          </tr>
+          </tfoot>
+        </table>				
+      
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+	        <!--</div>-->
+        <div class="footer">
+            <div class="pull-right">
+                Laboratory Information Management System (LIMS) v1.0 Beta            </div>
+            <div>
+                © 2026            </div>
+        </div>
+		<!-- Start: Notifications Panel -->
+        		<!-- Finish: Notifications Panel -->        
+    </div>
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top Button-->
+    <a class="scroll-to-top rounded" href="#page-top">
+    <i class="fas fa-angle-up"></i>
+    </a>
+
+
+    {% endblock content %} 
+
+{% block extra_js %} {% endblock extra_js %}

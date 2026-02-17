@@ -1,0 +1,25 @@
+base.html
+404.html
+500.html
+list.html
+detail.html
+update.html
+
+# core
+index.html
+register.html
+login.html
+login_index.html
+profile.html
+settings.html
+password_reset.html
+search.html
+search_results.html
+
+stage1_search.html
+stage2_testing.html
+stage3_recommend.html
+stage4_approve.html
+sample_list.html
+sample_create.html
+sample_report.html

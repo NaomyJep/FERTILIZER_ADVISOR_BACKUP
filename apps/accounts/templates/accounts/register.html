@@ -1,0 +1,162 @@
+{% extends 'base.html' %}
+<!-- load neccessities -->
+{% load i18n crispy_forms_tags widget_tweaks static %}
+
+<!-- title -->
+{% block title %} {% trans "Register | " %} {% endblock %}
+
+<!--extra css -->
+{% block extra_css %}
+<!-- Custom styles for this page -->
+<link
+  href="{% static 'vendor/datatables/dataTables.bootstrap4.min.css' %}"
+  rel="stylesheet"
+/>
+
+.login-container {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background-color: #f3f3f4;
+    position: relative;
+}
+{% endblock extra_css %}
+
+<!--content-->
+{% block content %}
+
+
+<!-- Page Wrapper -->
+<div id="wrapper">
+  <!-- Content Wrapper -->
+  <div
+    id="content-wrapper"
+    class="d-flex flex-column"
+    style="min-height: 100vh; 
+         background: url({% static 'img/a4.jpg' %}) !important;
+         background-position: center !important;
+         background-size: cover !important;"
+  >
+    <!-- Main Content -->
+    <div id="content" style="display: flex; align-items: center">
+      <!-- Begin Page Content -->
+      <div class="container-fluid login-container" style="background-color:#ffffff;">
+        <div class="row w-100">
+            <!-- Image Section -->
+            <div class="col-md-6 login-image d-none d-md-block"></div>
+
+            <!-- Login Form Section -->
+            <div class="col-md-6 login-form">
+                <!-- Top Right Logo -->
+                <div class="top-right-logo">
+                    <img src="{% static 'img/logos/emblem.png' %}" alt="Top Right Logo">
+                </div>
+
+                <div class="middle-box text-center loginscreen animated fadeInDown">
+                    <h2>Welcome to LIMS</h2>     
+                    <p>Register User to <span class="font-bold">Laboratory Information Management System (LIMS)</span></p>    
+					     
+                    <form
+                        class="m-t"
+                        method="POST"
+                        action="{% url 'register' %}"
+                        novalidate
+                        >
+                        {% csrf_token %}
+                        <!-- hidden_fields -->
+                        {% for hidden_field in form.hidden_fields %}
+                        <!-- hidden_field -->
+                        {{ hidden_field }}
+                        <!-- end for -->
+                        {% endfor %}
+
+                        <!-- if errors -->
+                        {% if form.non_field_errors %}
+                        <div class="alert alert-danger" role="alert">
+                            <!-- begin for loop-->
+                            {% for error in form.non_field_errors %}
+                            <!-- error here -->
+                            {{ error }}
+                            <!-- endfor loop -->
+                            {% endfor %}
+                        </div>
+                        {% endif %}
+
+                        <!-- visible fields -->
+                        {% for field in form.visible_fields %}
+
+                        <div class="form-group">
+                            {{ field.label_tag }}
+
+                            <!-- if form present: -->
+                            {% if form.is_bound %}
+
+                            <!-- if field.errors: -->
+                            {% if field.errors %} {% render_field field class="form-control
+                            is-invalid" %}
+                            <!-- field.errors -->
+                            {% for error in field.errors %}
+                            <div class="invalid-feedback">{{ error }}</div>
+                            {% endfor %} {% else %}
+                            <!-- all fields wth no errors -->
+                            {% render_field field class="form-control form-control-user
+                            is-valid"  placeholder="{{ field.label_tag }}" %} {% endif %}
+
+                            <!-- else if form not bound -->
+                            {% else %}
+                            <!-- display field -->
+                            {% render_field field class="form-control form-control-user" %}
+                            {% endif %}
+
+                            <!-- field helptext -->
+                            {% if field.help_text %}
+                            <small class="form-text text-muted">
+                            {% comment %} {{ field.help_text }} {% endcomment %}
+                            </small>
+                            {% endif %}
+                        </div>
+
+                        {% endfor %}   
+                        
+                        <button type="submit" class="btn btn-primary block full-width m-b">Sign in</button>
+                    </form>
+
+                </div>    
+                <!-- End of middle-box-->
+
+                <!-- Bottom Logos -->
+                <div class="bottom-logos">
+                    <img src="{% static 'img/logos/kalro.png' %}" alt="Logo 1">
+                    <img src="{% static 'img/logos/navcdp.png' %}" alt="Logo 2">
+                    <img src="{% static 'img/logos/cropnuts.png' %}" alt="Logo 3">
+                    <img src="{% static 'img/logos/uon.png' %}" alt="Logo 4">
+                </div>
+                <!-- End of bottom logos-->
+
+            </div>
+            <!-- End of Login form section -->
+
+          </div>
+          <!-- End of Row -->
+
+      </div>
+      <!-- /.container-fluid -->
+    </div>
+    <!-- End of Main Content -->
+
+  </div>
+  <!-- End of Content Wrapper -->
+</div>
+<!-- End of Page Wrapper -->
+
+<!-- Scroll to Top Button-->
+<a class="scroll-to-top rounded" href="#page-top">
+  <i class="fas fa-angle-up"></i>
+</a>
+
+{% endblock %} 
+
+{% block extra_js %} 
+{% endblock extra_js %}

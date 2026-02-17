@@ -1,0 +1,202 @@
+[
+  {
+    "crop": "Maize",
+    "min_pH": 5.5,
+    "max_pH": 7.0,
+    "nitrogen": 120,
+    "phosphorus": 60,
+    "potassium": 40,
+    "fertilizer": "DAP + CAN",
+    "application": "Apply DAP at planting, CAN top-dressed at 4 WAP"
+  },
+  {
+    "crop": "Beans",
+    "min_pH": 5.8,
+    "max_pH": 6.8,
+    "nitrogen": 20,
+    "phosphorus": 40,
+    "potassium": 30,
+    "fertilizer": "TSP + Manure",
+    "application": "Apply TSP at planting, incorporate manure"
+  },
+  {
+    "crop": "Rice",
+    "min_pH": 5.5,
+    "max_pH": 6.5,
+    "nitrogen": 100,
+    "phosphorus": 40,
+    "potassium": 40,
+    "fertilizer": "NPK 17:17:17 + Urea",
+    "application": "Split Urea dose – half at tillering"
+  },
+  {
+    "crop": "Coffee",
+    "min_pH": 5.0,
+    "max_pH": 6.0,
+    "nitrogen": 80,
+    "phosphorus": 30,
+    "potassium": 100,
+    "fertilizer": "NPK 25:5:5",
+    "application": "Apply at onset of rains"
+  },
+  {
+    "crop": "Tomato",
+    "min_pH": 6.0,
+    "max_pH": 6.8,
+    "nitrogen": 150,
+    "phosphorus": 50,
+    "potassium": 100,
+    "fertilizer": "NPK 23:23:0 + Urea",
+    "application": "Basal NPK, Urea in 2 splits after transplanting"
+  },
+  {
+    "crop": "Cabbage",
+    "min_pH": 6.0,
+    "max_pH": 7.5,
+    "nitrogen": 180,
+    "phosphorus": 60,
+    "potassium": 120,
+    "fertilizer": "NPK 20:10:10 + CAN",
+    "application": "Apply NPK during transplanting, CAN after 3 WAP"
+  },
+  {
+    "crop": "Irish Potato",
+    "min_pH": 5.5,
+    "max_pH": 6.5,
+    "nitrogen": 90,
+    "phosphorus": 50,
+    "potassium": 100,
+    "fertilizer": "NPK 17:17:17 + Organic",
+    "application": "Mix NPK at planting, organic for structure"
+  },
+  {
+    "crop": "Sorghum",
+    "min_pH": 5.0,
+    "max_pH": 7.0,
+    "nitrogen": 60,
+    "phosphorus": 30,
+    "potassium": 30,
+    "fertilizer": "SSP + Urea",
+    "application": "Apply SSP at sowing, top-dress Urea"
+  },
+  {
+    "crop": "Millet",
+    "min_pH": 5.0,
+    "max_pH": 6.5,
+    "nitrogen": 50,
+    "phosphorus": 30,
+    "potassium": 30,
+    "fertilizer": "DAP + Manure",
+    "application": "Use DAP at planting, supplement with manure"
+  },
+  {
+    "crop": "Sugarcane",
+    "min_pH": 5.5,
+    "max_pH": 7.0,
+    "nitrogen": 160,
+    "phosphorus": 60,
+    "potassium": 120,
+    "fertilizer": "NPK 26:0:10 + CAN",
+    "application": "Apply early, split application in phases"
+  },
+  {
+    "crop": "Groundnuts",
+    "min_pH": 5.5,
+    "max_pH": 6.5,
+    "nitrogen": 20,
+    "phosphorus": 30,
+    "potassium": 40,
+    "fertilizer": "SSP + Lime",
+    "application": "Use SSP, correct soil pH with lime"
+  },
+  {
+    "crop": "Tea",
+    "min_pH": 4.5,
+    "max_pH": 5.5,
+    "nitrogen": 100,
+    "phosphorus": 25,
+    "potassium": 40,
+    "fertilizer": "NPK 25:5:5 + Sulphur",
+    "application": "Apply monthly in split doses"
+  },
+  {
+    "crop": "Sunflower",
+    "min_pH": 5.5,
+    "max_pH": 7.5,
+    "nitrogen": 90,
+    "phosphorus": 50,
+    "potassium": 80,
+    "fertilizer": "NPK 15:15:15",
+    "application": "Broadcast or band placement"
+  },
+  {
+    "crop": "Avocado",
+    "min_pH": 5.0,
+    "max_pH": 6.5,
+    "nitrogen": 60,
+    "phosphorus": 40,
+    "potassium": 80,
+    "fertilizer": "Organic + NPK 17:17:17",
+    "application": "Use compost + NPK annually"
+  },
+  {
+    "crop": "Pineapple",
+    "min_pH": 4.5,
+    "max_pH": 6.0,
+    "nitrogen": 60,
+    "phosphorus": 40,
+    "potassium": 90,
+    "fertilizer": "NPK 17:17:17 + Sulphate of Potash",
+    "application": "Apply before rains and after harvesting"
+  },
+  {
+    "crop": "Mango",
+    "min_pH": 5.5,
+    "max_pH": 7.0,
+    "nitrogen": 40,
+    "phosphorus": 30,
+    "potassium": 60,
+    "fertilizer": "Compost + NPK 20:10:10",
+    "application": "Fertilize before flowering"
+  },
+  {
+    "crop": "Passion Fruit",
+    "min_pH": 6.0,
+    "max_pH": 6.5,
+    "nitrogen": 100,
+    "phosphorus": 60,
+    "potassium": 80,
+    "fertilizer": "NPK 17:17:17 + Farmyard Manure",
+    "application": "Apply manure annually and NPK thrice a year"
+  },
+  {
+    "crop": "Banana",
+    "min_pH": 5.5,
+    "max_pH": 7.5,
+    "nitrogen": 150,
+    "phosphorus": 50,
+    "potassium": 200,
+    "fertilizer": "NPK 25:5:5 + Organic",
+    "application": "Apply after every harvest"
+  },
+  {
+    "crop": "Peas",
+    "min_pH": 6.0,
+    "max_pH": 7.0,
+    "nitrogen": 30,
+    "phosphorus": 60,
+    "potassium": 40,
+    "fertilizer": "TSP + Organic",
+    "application": "Apply TSP at planting, organic before rains"
+  },
+  {
+    "crop": "Chili",
+    "min_pH": 5.5,
+    "max_pH": 6.5,
+    "nitrogen": 120,
+    "phosphorus": 40,
+    "potassium": 60,
+    "fertilizer": "NPK 23:23:0 + Urea",
+    "application": "Split Urea dose after flowering"
+  }
+]

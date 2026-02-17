@@ -1,0 +1,285 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Agricultural green theme */
+    --background: 120 20% 98%;
+    --foreground: 140 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 25% 15%;
+
+    /* Fresh green - main brand */
+    --primary: 145 63% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Earth/soil tones */
+    --secondary: 30 25% 95%;
+    --secondary-foreground: 30 30% 25%;
+
+    --muted: 120 15% 95%;
+    --muted-foreground: 140 10% 45%;
+
+    /* Sky blue for climate */
+    --accent: 200 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 15% 88%;
+    --input: 140 15% 88%;
+    --ring: 145 63% 42%;
+
+    --radius: 0.75rem;
+
+    /* Custom colors */
+    --soil: 30 40% 35%;
+    --soil-light: 30 30% 92%;
+    --climate: 200 85% 55%;
+    --climate-light: 200 85% 95%;
+    --warning: 45 93% 47%;
+    --warning-light: 45 93% 92%;
+    --success: 145 63% 42%;
+    --success-light: 145 50% 92%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(
+      135deg,
+      hsl(145 63% 42%) 0%,
+      hsl(160 55% 38%) 100%
+    );
+    --gradient-soil: linear-gradient(135deg, hsl(260 60% 55%) 0%, hsl(280 55% 50%) 100%);
+    --gradient-climate: linear-gradient(
+      135deg,
+      hsl(200 85% 55%) 0%,
+      hsl(220 80% 50%) 100%
+    );
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-card: 0 2px 8px -2px rgb(0 0 0 / 0.08), 0 4px 16px -4px rgb(0 0 0 / 0.06);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 140 20% 8%;
+    --foreground: 120 15% 95%;
+
+    --card: 140 20% 12%;
+    --card-foreground: 120 15% 95%;
+
+    --popover: 140 20% 12%;
+    --popover-foreground: 120 15% 95%;
+
+    --primary: 145 55% 50%;
+    --primary-foreground: 140 25% 10%;
+
+    --secondary: 140 15% 18%;
+    --secondary-foreground: 120 15% 90%;
+
+    --muted: 140 15% 18%;
+    --muted-foreground: 120 10% 60%;
+
+    --accent: 200 75% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 15% 22%;
+    --input: 140 15% 22%;
+    --ring: 145 55% 50%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+}
+
+@layer components {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-soil {
+    background: var(--gradient-soil);
+  }
+
+  .gradient-climate {
+    background: var(--gradient-climate);
+  }
+
+  .card-elevated {
+    box-shadow: var(--shadow-card);
+  }
+
+  .step-connector {
+    @apply h-0.5 flex-1 bg-border transition-colors duration-300;
+  }
+
+  .step-connector-active {
+    @apply bg-primary;
+  }
+
+  .crop-chip {
+    @apply px-4 py-2 rounded-lg border border-border bg-card text-foreground 
+           cursor-pointer transition-all duration-200 hover:border-primary hover:bg-primary/5;
+  }
+
+  .crop-chip-selected {
+    @apply border-primary bg-primary text-green-700-foreground hover:bg-primary hover:text-green-700-foreground;
+  }
+
+  .stat-card {
+    @apply flex flex-col items-center gap-1;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-input bg-background px-3 py-2 text-sm
+           ring-offset-background placeholder:text-muted-foreground
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring
+           disabled:cursor-not-allowed disabled:opacity-50 transition-shadow;
+  }
+
+  /* Seasonal pattern animations */
+  @keyframes pulse-subtle {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.85;
+    }
+  }
+
+  @keyframes bounce-slow {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes spin-slow {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes rain-fall {
+    0% {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+    10% {
+      opacity: 1;
+    }
+    90% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(400%);
+      opacity: 0;
+    }
+  }
+
+  .animate-pulse-subtle {
+    animation: pulse-subtle 2s ease-in-out infinite;
+  }
+
+  .animate-bounce-slow {
+    animation: bounce-slow 2s ease-in-out infinite;
+  }
+
+  .animate-spin-slow {
+    animation: spin-slow 10s linear infinite;
+  }
+
+  .rain-drop {
+    position: absolute;
+    width: 2px;
+    height: 20px;
+    background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.5));
+    animation: rain-fall 1.5s linear infinite;
+  }
+
+  .rain-drop-1 {
+    left: 20%;
+    animation-delay: 0s;
+  }
+  .rain-drop-2 {
+    left: 50%;
+    animation-delay: 0.3s;
+  }
+  .rain-drop-3 {
+    left: 80%;
+    animation-delay: 0.6s;
+  }
+
+  .sun-ray {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(255, 255, 255, 0.3),
+      transparent
+    );
+    animation: pulse-subtle 3s ease-in-out infinite;
+  }
+
+  .sun-ray-1 {
+    top: 30%;
+    animation-delay: 0s;
+  }
+  .sun-ray-2 {
+    top: 60%;
+    animation-delay: 0.5s;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
